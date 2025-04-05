@@ -6,9 +6,12 @@ body {
     background: linear-gradient(135deg, #e6f0fa 0%, #f5f7ff 100%); /* Gradient background like Atom.com */
     color: #333;
     line-height: 1.6;
+    min-height: 100vh; /* Ensure body takes up full viewport height */
+    display: flex; /* Use flexbox to structure the layout */
+    flex-direction: column; /* Stack children vertically */
 }
 
-/* Navigation Bar (Matching Atom.com but with white background) */
+/* Navigation Bar (White background) */
 .navbar {
     background: #fff; /* White background */
     padding: 10px 0;
@@ -34,15 +37,8 @@ body {
 }
 
 .navbar-logo {
-    width: 24px;
-    height: 24px;
-    margin-right: 8px;
-}
-
-.navbar-left span {
-    color: #1a1a1a; /* Dark color for contrast on white background */
-    font-size: 1.2rem;
-    font-weight: 600;
+    width: 150px; /* Adjusted width for the new logo */
+    height: auto; /* Maintain aspect ratio */
 }
 
 .navbar-right a {
@@ -64,6 +60,7 @@ body {
 /* Main Content */
 main {
     margin-top: 60px; /* Space for the fixed navbar */
+    flex: 1; /* Make main content grow to push footer to the bottom */
 }
 
 .hero {
@@ -139,15 +136,14 @@ footer {
 }
 
 .footer-logo {
-    width: 24px;
-    height: 24px;
-    margin-right: 8px;
+    width: 120px; /* Adjusted width for the new logo in the footer */
+    height: auto; /* Maintain aspect ratio */
 }
 
-.footer-left span, .footer-left a {
+.footer-left a {
     color: #333;
     text-decoration: none;
-    margin-right: 8px;
+    margin-left: 8px;
 }
 
 .footer-right a {
@@ -173,12 +169,18 @@ footer {
     .navbar-right a {
         margin: 0 10px;
     }
+    .navbar-logo {
+        width: 120px; /* Slightly smaller for mobile */
+    }
     .footer-container {
         flex-direction: column;
         text-align: center;
     }
     .footer-left, .footer-right {
         margin: 10px 0;
+    }
+    .footer-logo {
+        width: 100px; /* Slightly smaller for mobile */
     }
     .feature-item {
         flex: 1 1 100%;
