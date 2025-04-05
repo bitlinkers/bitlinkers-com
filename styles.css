@@ -14,7 +14,7 @@ body {
 /* Navigation Bar (White background) */
 .navbar {
     background: #fff; /* White background */
-    padding: 10px 0;
+    padding: 5px 0; /* Reduced padding to make navbar shorter */
     position: fixed;
     width: 100%;
     top: 0;
@@ -36,9 +36,10 @@ body {
     align-items: center;
 }
 
-.navbar-logo {
-    width: 150px; /* Adjusted width for the new logo */
-    height: auto; /* Maintain aspect ratio */
+.navbar-brand {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1a1a1a;
 }
 
 .navbar-right a {
@@ -59,7 +60,7 @@ body {
 
 /* Main Content */
 main {
-    margin-top: 60px; /* Space for the fixed navbar */
+    margin-top: 40px; /* Adjusted for shorter navbar without logo */
     flex: 1; /* Make main content grow to push footer to the bottom */
 }
 
@@ -116,7 +117,7 @@ main {
 /* Footer (Matching Atom.com) */
 footer {
     background: #fff;
-    padding: 20px 0;
+    padding: 10px 0; /* Reduced padding to make footer shorter */
     border-top: 1px solid #e0e0e0;
     font-size: 0.9rem;
 }
@@ -135,9 +136,11 @@ footer {
     align-items: center;
 }
 
-.footer-logo {
-    width: 120px; /* Adjusted width for the new logo in the footer */
-    height: auto; /* Maintain aspect ratio */
+.footer-brand {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin-right: 8px;
 }
 
 .footer-left a {
@@ -164,23 +167,20 @@ footer {
         text-align: center;
     }
     .navbar-right {
-        margin-top: 10px;
+        margin-top: 5px; /* Reduced margin for mobile */
     }
     .navbar-right a {
         margin: 0 10px;
     }
-    .navbar-logo {
-        width: 120px; /* Slightly smaller for mobile */
+    main {
+        margin-top: 30px; /* Adjust for smaller navbar height on mobile */
     }
     .footer-container {
         flex-direction: column;
         text-align: center;
     }
     .footer-left, .footer-right {
-        margin: 10px 0;
-    }
-    .footer-logo {
-        width: 100px; /* Slightly smaller for mobile */
+        margin: 5px 0; /* Reduced margin for mobile */
     }
     .feature-item {
         flex: 1 1 100%;
