@@ -1,0 +1,15 @@
+const choices = [...document.querySelectorAll('[data-topic]')];
+const requested = new URLSearchParams(location.search).get('service');
+const selected = choices.find(link => link.dataset.topic === requested) || choices[0];
+const { title, hint, url } = selected.dataset;
+selected.setAttribute('aria-current', 'true');
+document.querySelector('h1').textContent = title;
+document.querySelector('.contact-intro h1 + p').textContent = hint;
+document.title = selected.textContent + ' | BitLinkers';
+const openLink = document.querySelector('#form > .open-form');
+openLink.href = url;
+openLink.hidden = false;
+const frame = document.querySelector('#form iframe');
+frame.title = title + ' | BitLinkers';
+frame.src = url + '&embed=true';
+frame.hidden = false;

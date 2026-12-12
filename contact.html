@@ -9,7 +9,8 @@
 <link rel="stylesheet" href="styles.css?v=3">
 <meta name="theme-color" content="#0c223c">
 <link rel="icon" href="mark.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="contact.css?v=1">
+<link rel="stylesheet" href="contact.css?v=2">
+<script src="inquiry.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,13 +20,13 @@
 <a href="services.html">Business IT</a>
 <a href="smart-home.html">Home Tech</a>
 <a href="support.html">Support</a>
-<a href="contact.html" aria-current="page">Contact</a></nav>
+<a href="#form" aria-current="page">Contact</a></nav>
 <details class="mobile"><summary>Menu<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6h20M2 12h20M2 18h20"/></svg></summary>
 <nav aria-label="Mobile navigation"><a href="./">Home</a>
 <a href="services.html">Business IT</a>
 <a href="smart-home.html">Home Tech</a>
 <a href="support.html">Support</a>
-<a href="contact.html" aria-current="page">Contact</a></nav></details>
+<a href="#form" aria-current="page">Contact</a></nav></details>
 </div></header>
 <main id="main">
 <section class="wrap inquiry" id="topics">
@@ -36,8 +37,22 @@
     <p>Prefer to email us directly?<br><a href="mailto:info@bitlinkers.com">info@bitlinkers.com</a></p>
   </div>
   <div id="form">
-    <a class="open-form" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUNjIxWEpKOTRCMDA5TUpFM1c2N045TVhHTi4u" target="_blank" rel="noopener noreferrer">Open form in a new tab <span aria-hidden="true">↗</span></a>
-    <iframe title="Get in touch with BitLinkers" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUNjIxWEpKOTRCMDA5TUpFM1c2N045TVhHTi4u&amp;embed=true" referrerpolicy="no-referrer"></iframe>
+    <div class="topic-list" aria-label="Inquiry type" role="group">
+      <a href="contact.html#form" data-topic="general" data-title="What can we help with?" data-hint="Send a message right here. No sign-in or email app needed." data-url="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUNjIxWEpKOTRCMDA5TUpFM1c2N045TVhHTi4u">General inquiry</a>
+      <a href="contact.html?service=business#form" data-topic="business" data-title="Plan your business IT project" data-hint="Tell us about your team, your current systems and what you’d like to change." data-url="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMTFWVk5BTFdRUUI0NUJGVURGWVMwWUxETC4u">Business IT</a>
+      <a href="contact.html?service=home#form" data-topic="home" data-title="Get help at home" data-hint="Tell us which devices you use and what you’d like to install, connect or fix." data-url="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMklNQTFWUEpaQlpPVFpTR1dHUEczUzZSSS4u">Home tech</a>
+      <a href="contact.html?service=website#form" data-topic="website" data-title="Discuss your website" data-hint="Tell us about your site, hosting or domain and what you need help with." data-url="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMFlOV0NXVEFFS1BOWDRPRU1XMFRCMklERy4u">Websites</a>
+      <a href="contact.html?service=support#form" data-topic="support" data-title="Report a technical issue" data-hint="Describe the problem, when it started and who’s affected. Leave out passwords and verification codes." data-url="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMFpUMUdaOEtCQ1NSTE4xMlQ1NzZTUFowMS4u">Tech support</a>
+    </div>
+    <a hidden class="open-form" target="_blank" rel="noopener noreferrer">Open form in a new tab <span aria-hidden="true">↗</span></a>
+    <iframe title="BitLinkers contact form" referrerpolicy="no-referrer" hidden></iframe>
+    <noscript><p>To use a form, enable JavaScript or open it in a new tab:</p>
+      <a class="open-form" target="_blank" rel="noopener noreferrer" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUNjIxWEpKOTRCMDA5TUpFM1c2N045TVhHTi4u">General inquiry</a>
+      <a class="open-form" target="_blank" rel="noopener noreferrer" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMTFWVk5BTFdRUUI0NUJGVURGWVMwWUxETC4u">Business IT</a>
+      <a class="open-form" target="_blank" rel="noopener noreferrer" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMklNQTFWUEpaQlpPVFpTR1dHUEczUzZSSS4u">Home tech</a>
+      <a class="open-form" target="_blank" rel="noopener noreferrer" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMFlOV0NXVEFFS1BOWDRPRU1XMFRCMklERy4u">Websites</a>
+      <a class="open-form" target="_blank" rel="noopener noreferrer" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6mRg2RP_fUGonyOCaAtYg3l5RdLyx7pIpBUsR_YOsTpUMFpUMUdaOEtCQ1NSTE4xMlQ1NzZTUFowMS4u">Tech support</a>
+    </noscript>
   </div>
 </section>
 </main>

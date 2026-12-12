@@ -17,3 +17,9 @@
   .contact-intro { padding-top:3.2rem }
   #form iframe { height:68rem }
 }
+#form [hidden] { display:none }
+.topic-list { display:flex; flex-wrap:wrap; gap:.45rem }
+.topic-list a { display:flex; align-items:center; min-height:44px; padding:.5rem .8rem; background:white; text-decoration:none; border:1px solid var(--line); border-radius:.6rem; font-size:.94rem }
+.topic-list a:hover { border-color:var(--accent) }
+.topic-list a[aria-current] { background:var(--accent); color:white }
+@media(max-width:21rem) { #form { margin-inline:-1rem } .topic-list,.open-form { margin-inline:.75rem } }
