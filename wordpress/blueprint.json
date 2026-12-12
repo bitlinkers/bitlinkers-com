@@ -25,7 +25,7 @@
     {
       "step": "writeFile",
       "path": "/wordpress/wp-content/themes/bitlinkers-astra/functions.php",
-      "data": "<?php\ndefined('ABSPATH') || exit;\nadd_action('wp_enqueue_scripts', static function () {\n    if (is_page()) {\n        wp_enqueue_style('bitlinkers-astra', get_stylesheet_uri(), array('astra-theme-css'), wp_get_theme()->get('Version'));\n    }\n}, 30);\n"
+      "data": "<?php\ndefined('ABSPATH') || exit;\nadd_action('wp_enqueue_scripts', static function () {\n    if (is_page()) {\n        wp_enqueue_style('bitlinkers-astra', get_stylesheet_uri(), array('astra-theme-css'), wp_get_theme()->get('Version'));\n    }\n}, 30);\n\n// Resolve site links from the WordPress base URL, including on subdirectory hosts.\nadd_filter('render_block_core/html', static function ($html) {\n    if (!is_page()) { return $html; }\n    return preg_replace_callback('~href=\"(/(?:business-it|home-tech|support|contact)/(?:#[a-z-]+)?)\"~', static function ($match) {\n        return 'href=\"' . esc_url(home_url($match[1])) . '\"';\n    }, $html);\n});\n"
     },
     {
       "step": "writeFile",
