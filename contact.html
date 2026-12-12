@@ -9,6 +9,8 @@
 <link rel="stylesheet" href="styles.css?v=3">
 <meta name="theme-color" content="#0c223c">
 <link rel="icon" href="mark.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="contact.css">
+<script src="contact.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,37 +29,44 @@
 <a href="contact.html" aria-current="page">Contact</a></nav></details>
 </div></header>
 <main id="main">
-<section class="hero inner"><div class="wrap hero-layout">
-<div class="intro">
-<p class="kicker">Get in touch</p>
-<h1>What can we help with?</h1>
-<p class="lead">Email us about a project or a problem. Choose a topic below for a starting draft, or write to us directly.</p>
-<div class="actions"><a class="btn" href="mailto:info@bitlinkers.com">info@bitlinkers.com<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
-</div>
-
-</div></section>
-<section class="wrap group" id="topics"><h2>Start an email</h2><div class="cards n3">
-<article class="card">
-  <div class="badge"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V4h10v17m0-12h4v12M8 8h.8M11.4 8h.8M8 12h.8M11.4 12h.8M9 21v-5h2v5"/></svg></div>
-  <h3>Business project</h3>
-  <p>Tell us about your current setup, team size, and what you’d like to change.</p>
-  <a class="more" href="mailto:info@bitlinkers.com?subject=Business%20IT%20project&amp;body=Project%20goal%3A%0ACurrent%20setup%3A%0ATeam%20size%3A%0AIdeal%20timeline%3A%0A">Discuss a project<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
-</article>
-<article class="card">
-  <div class="badge"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10"/></svg></div>
-  <h3>Home tech visit</h3>
-  <p>Describe your equipment and what you’d like installed. Include your city or ZIP code to check availability.</p>
-  <a class="more" href="mailto:info@bitlinkers.com?subject=Home%20tech%20visit&amp;body=Device%20or%20network%3A%0AWhat%20I%20need%3A%0ACity%20or%20ZIP%20code%3A%0APreferred%20timing%3A%0A">Ask about a visit<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
-</article>
-<article class="card">
-  <div class="badge"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h20v13H2zM8 21h8m-4-4v4"/></svg></div>
-  <h3>Remote support</h3>
-  <p>Mention the device, app, or service that’s affected and when you first noticed the problem.</p>
-  <a class="more" href="mailto:info@bitlinkers.com?subject=Remote%20support&amp;body=Device%20or%20service%3A%0AWhat%20happened%3A%0AWhen%20it%20started%3A%0A">Request remote help<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
-</article>
-</div></section><p class="wrap note">These links open your email app. Please don’t include passwords, verification codes, or private account information.</p>
-
+<section class="wrap inquiry" id="topics">
+  <div>
+    <p class="kicker">Get in touch</p>
+    <h1>What can we help with?</h1>
+    <p>Tell us about your project or what’s gone wrong. We’ll reply by email.</p>
+    <p>Prefer to email us directly?<br><a href="mailto:info@bitlinkers.com">info@bitlinkers.com</a></p>
+  </div>
+  <form id="request" method="post" action="contact.html" data-endpoint="" novalidate>
+    <p id="notice" role="status">Online requests are currently unavailable. Please email info@bitlinkers.com.</p>
+    <fieldset disabled>
+      <legend>All fields are required.</legend>
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" maxlength="120" required aria-describedby="name-error">
+      <small id="name-error"></small>
+      <label for="email">Email address</label>
+      <input id="email" type="email" name="email" autocomplete="email" maxlength="254" required aria-describedby="email-error">
+      <small id="email-error"></small>
+      <label for="service">Service</label>
+      <select id="service" name="service" required aria-describedby="service-error">
+        <option value="">Choose a service</option>
+        <option value="website">Websites &amp; hosting</option>
+        <option value="business">Business IT</option>
+        <option value="microsoft">Microsoft 365 &amp; Entra ID</option>
+        <option value="development">Apps &amp; databases</option>
+        <option value="home">Home tech &amp; Wi-Fi</option>
+        <option value="support">Remote or on-site support</option>
+        <option value="other">Other / not sure</option>
+      </select>
+      <small id="service-error"></small>
+      <label for="message">Message</label>
+      <p id="hint">Please leave out passwords, verification codes and sensitive information.</p>
+      <textarea id="message" name="message" rows="5" maxlength="3000" required aria-describedby="hint message-error"></textarea>
+      <small id="message-error"></small>
+      <button class="btn" type="submit">Send message</button>
+    </fieldset>
+    <p id="result" role="status" tabindex="-1"></p>
+  </form>
+</section>
 </main>
-
 </body>
 </html>
