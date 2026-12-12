@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 412" fill="none">
+  <title>Connected office and home</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#97deed" opacity=".25"/></pattern>
+    <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#88e5da"/><stop offset="1" stop-color="#3d9fae"/></linearGradient>
+    <linearGradient id="roof" x2="1" y2="1"><stop stop-color="#7ae8cd"/><stop offset="1" stop-color="#35b99d"/></linearGradient>
+    <linearGradient id="base" x2=".85" y2="1"><stop stop-color="#28677d"/><stop offset="1" stop-color="#193f57"/></linearGradient>
+    <g id="tile" stroke="#65aabe" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M-111 0v15q0 5 8 9l95 50q8 4 16 0l95-50q8-4 8-9V0" fill="#113047"/>
+      <path d="M-103-7l95-50q8-4 16 0l95 50q16 8 0 16L8 59q-8 4-16 0l-95-50q-16-8 0-16Z" fill="url(#base)"/>
+      <path d="M-86 0 0-45 86 0 0 45Z" stroke="#4895a2" opacity=".6"/>
+    </g>
+    <g id="row" fill="#194c61">
+      <path d="M0 0h10v13H0zM17 0h10v13H17zM34 0h10v13H34z"/>
+    </g>
+    <g id="beacon"><circle r="9" fill="#6becd0" opacity=".17"/><circle r="4" fill="#72f4d5"/></g>
+  </defs>
+  <rect x="12" y="10" width="526" height="400" rx="90" fill="url(#dots)"/>
+  <g stroke="#498599" stroke-width="1.5" stroke-dasharray="4 7"><path d="m42 263 181 95 103-55"/><path d="m229 139 96-51 180 95"/></g>
+  <use href="#beacon" x="42" y="263"/><use href="#beacon" x="505" y="183"/>
+  <path d="M138 268v13q0 10 13 17l65 34q14 7 29 0l48-25q14-7 29 0l81 42" stroke="#6be4cc" stroke-width="3" stroke-linecap="round"/>
+  <use href="#beacon" x="269" y="319"/>
+  <use href="#tile" x="145" y="214"/>
+  <g stroke-linejoin="round" stroke="#153d54" stroke-width="2">
+    <path d="M93 89 153 58 207 86 147 118Z" fill="#d7f6ec"/>
+    <path d="M93 89 147 118V241L93 212Z" fill="#5896ad"/>
+    <path d="M147 118 207 86V209L147 241Z" fill="url(#glass)"/>
+    <path d="m110 87 41-21 37 20-41 22Z" fill="#70bfc1"/>
+    <path d="m128 78 22-12 19 10v12l-22 11-19-10Z" fill="#38758e"/>
+    <path d="m128 78 22-12 19 10-22 11Z" fill="#b9eddf"/>
+  </g>
+  <g transform="matrix(1 -.53 0 1 155 127)">
+    <use href="#row"/><use href="#row" y="22"/><use href="#row" y="44"/><use href="#row" y="66"/>
+    <path d="M17 86h14v25H17Z" fill="#183f56"/><path d="M0 44h10v13H0zM34 22h10v13H34zM17 0h10v13H17z" fill="#c6fff0"/>
+  </g>
+  <g transform="matrix(.88 .47 0 1 101 107)">
+    <use href="#row"/><use href="#row" y="22"/><use href="#row" y="44"/><use href="#row" y="66"/><use href="#row" y="88"/>
+    <path d="M0 22h10v13H0zM17 66h10v13H17z" fill="#86dece"/>
+  </g>
+  <use href="#tile" x="404" y="278"/>
+  <g stroke="#153d54" stroke-width="2.2" stroke-linejoin="round">
+    <path d="m340 220 64-34 67 35v58l-64 34-67-35Z" fill="#85baca"/>
+    <path d="M407 313v-58l33-59 31 25v58Z" fill="#e5f7ee"/>
+    <path d="m335 224 39-65 67 35-39 65Z" fill="url(#roof)"/>
+    <path d="m402 259 39-65 39 27-5 8-34-23-34 57Z" fill="#adecdd"/>
+    <path d="m365 177 7-12 66 34M355 194l65 35M346 211l65 35" stroke="#42a89c" opacity=".6"/>
+    <path d="m349 244 17 9v19l-17-9Zm27 14 17 9v19l-17-9Z" fill="#235976"/>
+    <path d="m416 271 15-8v37l-15 8Zm26-16 18-9v19l-18 9Z" fill="#286a81"/>
+    <path d="m441 225 5 4v10l-10 5v-10Z" fill="#387f90"/>
+  </g>
+  <g stroke="#7de5ce" stroke-linecap="round" stroke-width="4"><path d="M246 97q34-29 68 0M258 111q22-19 44 0M270 125q10-9 20 0"/></g>
+  <circle cx="280" cy="138" r="4" fill="#aff6dc"/>
+  <path d="M221 170 269 195q11 6 23 0l62-33" stroke="#76e5cc" stroke-width="2.5"/>
+  <use href="#beacon" x="221" y="170"/><use href="#beacon" x="354" y="162"/>
+</svg>
